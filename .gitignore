@@ -1,0 +1,34 @@
+# ===== 构建产物 =====
+build_*/
+debug/
+release/
+*.o
+*.obj
+moc_*
+ui_*.h
+qrc_*.cpp
+.qmake.stash
+Makefile
+Makefile.Debug
+Makefile.Release
+*.exe
+object_script.*
+
+# ===== 第三方库二进制（如有）=====
+*.dll
+*.dll.a
+*.lib
+*.exp
+*.a
+
+# ===== Qt / IDE =====
+*.user
+*.user.*
+*.autosave
+.vscode/
+.vs/
+
+# ===== 临时/备份 =====
+*.tmp
+*.bak
+*.log
